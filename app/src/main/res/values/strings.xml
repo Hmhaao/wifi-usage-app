@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">استهلاك الواي فاي</string>
+    <string name="device_note">ملحوظة: الرقم ده للموبايل ده بس، مش إجمالي كل الأجهزة اللي على الواي فاي.</string>
+    <string name="permission_button">افتح إذن قراءة الاستهلاك</string>
+    <string name="need_access">محتاج إذن قراءة الاستهلاك. اضغط الزرار اللي فوق، فعّل التطبيق، وارجع تاني.</string>
+    <string name="read_error">حصلت مشكلة في قراءة البيانات. جرّب تحديث تاني.</string>
+
+    <string name="today_value">النهارده: %1$s</string>
+    <string name="week_value">الأسبوع ده: %1$s</string>
+    <string name="cycle_value">الشهر ده (بيبدأ يوم %1$d): %2$s</string>
+    <string name="size_gb">%1$.2f جيجا</string>
+    <string name="size_mb">%1$.0f ميجا</string>
+
+    <string name="quota_title">الباقة الشهرية</string>
+    <string name="quota_hint">حجم الباقة بالجيجا (مثلاً 100)</string>
+    <string name="start_day_hint">يوم بداية الشهر (من 1 لـ 28)</string>
+    <string name="save">احفظ</string>
+    <string name="refresh">تحديث</string>
+    <string name="quota_not_set">اكتب حجم الباقة اللي عندك عشان نحسب الباقي.</string>
+    <string name="quota_remaining">فاضل %1$s من %2$s (%3$d%%)</string>
+    <string name="quota_over">خلصت الباقة! زودت %1$s</string>
+    <string name="invalid_input">اكتب أرقام صح: حجم الباقة رقم، ويوم البداية من 1 لـ 28.</string>
+
+    <string name="top_apps_title">أكتر التطبيقات استهلاكاً الشهر ده</string>
+    <string name="top_apps_none">مفيش بيانات لسه.</string>
+    <string name="unknown_app">تطبيق غير معروف</string>
+</resources>
